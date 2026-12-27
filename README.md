@@ -4,6 +4,7 @@ Small, tested pieces of code from the articles on [bgezer.com](https://bgezer.co
 
 | Question | Folder |
 |---|---|
+| How do I test that an app doesn't just go silent? | [agents-hide](agents-hide/) |
 | Which way is down, when a turning plane fools the iPhone's gravity? | [turning-plane](turning-plane/) |
 | How do I fix a phone's compass with a picture of the sun? | [sun-compass](sun-compass/) |
 | How do I find a phone's heading from the roads in a photo? | [roads-below](roads-below/) |
