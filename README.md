@@ -6,6 +6,7 @@ Small, tested pieces of code from the articles on [bgezer.com](https://bgezer.co
 |---|---|
 | Which way is down, when a turning plane fools the iPhone's gravity? | [turning-plane](turning-plane/) |
 | How do I fix a phone's compass with a picture of the sun? | [sun-compass](sun-compass/) |
+| How do I find a phone's heading from the roads in a photo? | [roads-below](roads-below/) |
 | How does a phone know that it is flying, without a network? | [flying-or-on-the-ground](flying-or-on-the-ground/) |
 | How high can the ground be here? Europe and the US in 3.6 MB | [continent](continent/) |
 
