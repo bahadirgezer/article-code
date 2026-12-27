@@ -9,6 +9,7 @@ Small, tested pieces of code from the articles on [bgezer.com](https://bgezer.co
 | How do I find a phone's heading from the roads in a photo? | [roads-below](roads-below/) |
 | How does a phone know that it is flying, without a network? | [flying-or-on-the-ground](flying-or-on-the-ground/) |
 | How high can the ground be here? Europe and the US in 3.6 MB | [continent](continent/) |
+| Are these two ads the same flat? | [same-flat](same-flat/) |
 
 Most of it comes from [Ubi](https://ubi.versamigo.com/), my iPhone app that names what you see from a plane window. The TypeScript runs as it is in Node 22.18 or later, and is short enough to rewrite in Swift or Kotlin.
 
