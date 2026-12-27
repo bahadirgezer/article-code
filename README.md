@@ -2,6 +2,10 @@
 
 Small, tested pieces of code from the articles on [bgezer.com](https://bgezer.com/writing/). Each folder answers one question and needs no packages: copy what you want.
 
+| Question | Folder |
+|---|---|
+| Which way is down, when a turning plane fools the iPhone's gravity? | [turning-plane](turning-plane/) |
+
 Most of it comes from [Ubi](https://ubi.versamigo.com/), my iPhone app that names what you see from a plane window. The TypeScript runs as it is in Node 22.18 or later, and is short enough to rewrite in Swift or Kotlin.
 
 ```sh
